@@ -1,0 +1,4 @@
+.cache.sqlite
+__pycache__
+data/dem_vietnam.tif
+data/processed/stations/*
